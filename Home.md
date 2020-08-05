@@ -45,3 +45,20 @@ Deploy application:
 ```bash
 ~/google-cloud-sdk/bin/gcloud app deploy
 ```
+
+# git Workflow
+Pull down changes from remote master:
+```bash
+git pull
+```
+
+Checkout a new branch:
+```bash
+get checkout -b new-branch-name
+```
+
+Push the branch up to remote:
+```bash
+git push origin new-branch-name
+```
+Then a pull request can be started on GitHub.
