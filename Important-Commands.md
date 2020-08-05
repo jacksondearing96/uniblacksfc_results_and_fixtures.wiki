@@ -4,4 +4,47 @@ To run all unit tests:
 python -m unittest discover -p 'test_*'
 ```
 
-# App Engine
+# Virtual Environment
+Create a virtual environment:
+```bash
+virtualenv venv
+```
+
+Enter the virtual environment called venv:
+```bash
+source venv/bin/activate
+```
+
+Exit the virtual environment:
+```bash
+deactivate
+```
+
+# gcloud and App Engine
+Initialise gcloud:
+```bash
+./~/google-cloud-sdk/bin/gcloud init
+```
+
+Update the requirements.txt based on pip within the venv:
+```bash
+pip freeze > requirements.txt
+```
+
+Install the requirements into the lib dir
+```bash
+pip install -t lib -r requirements.txt
+```
+
+Run a test server (similar to what will be deployed):
+```bash
+dev_appserver.py --application=sub-auto app.yaml
+```
+
+Deploy application:
+```bash
+~/google-cloud-sdk/bin/gcloud app deploy
+```
+
+
+
