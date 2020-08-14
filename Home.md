@@ -57,6 +57,12 @@ Checkout a new branch:
 get checkout -b new-branch-name
 ```
 
+Make some changes, then commit them:
+```bash
+git add file1 file2
+git commit -m "Short message about changes"
+```
+
 Push the branch up to remote:
 ```bash
 git push origin new-branch-name
