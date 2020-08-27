@@ -41,6 +41,11 @@ Run a test server (similar to what will be deployed):
 dev_appserver.py --application=sub-auto app.yaml
 ```
 
+Access the test application file storage:
+```
+http://localhost:8000/datastore
+```
+
 Deploy application:
 ```bash
 ~/google-cloud-sdk/bin/gcloud app deploy
