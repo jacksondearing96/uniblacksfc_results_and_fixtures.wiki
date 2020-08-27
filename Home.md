@@ -46,6 +46,11 @@ Deploy application:
 ~/google-cloud-sdk/bin/gcloud app deploy
 ```
 
+GCS Storage:
+```
+https://console.cloud.google.com/storage/browser/sub-auto.appspot.com;tab=objects?forceOnBucketsSortingFiltering=false&project=sub-auto&prefix=
+```
+
 # git Workflow
 Pull down changes from remote master:
 ```bash
